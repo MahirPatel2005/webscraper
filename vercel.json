@@ -2,9 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm install && npm --prefix frontend install && npm --prefix frontend run build",
   "outputDirectory": "frontend/dist",
-  "functions": {
-    "api/index.js": { "runtime": "nodejs20" }
-  },
   "regions": ["sin1"],
   "rewrites": [
     { "source": "/widget", "destination": "/index.html" },
