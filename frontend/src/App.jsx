@@ -95,6 +95,10 @@ export default function App() {
   const isFirstRender = useRef(true);
   const [isAdminView, setIsAdminView] = useState(false);
   const [isWidgetView, setIsWidgetView] = useState(false);
+  const [adminToken, setAdminToken] = useState(() => {
+    if (typeof window === 'undefined') return null;
+    return localStorage.getItem('adminToken');
+  });
   const CACHE_KEY = 'she_real_estate_listings_v1';
   const lastFetchTimeRef = useRef(0);
 
